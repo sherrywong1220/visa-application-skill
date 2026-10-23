@@ -1,0 +1,4 @@
+interface:
+  display_name: "签证申请与复核"
+  short_description: "依据个人身份和地域识别签证类别，准备访问目的材料，核对申请及附件并交付复核"
+  default_prompt: "使用 $visa-application，根据我的身份、护照、居住及递交地域和实际访问计划核验适用类别，准备 purpose of visit 材料并核对申请，在提交前交给我复核。"
